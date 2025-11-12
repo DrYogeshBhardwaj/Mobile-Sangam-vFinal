@@ -1,0 +1,15 @@
+{
+  "report": {
+    "title": "🔱 Sinaank Nyaya — Unified Report",
+    "dateLine": "Today, {{date}}: Mulank {{mulank}} and Bhagyank {{bhagyank}}.",
+    "defs": "Mobank is the last non-zero digit of the mobile number. Yogank is the digital root of all digits (1–9). Naamank is the sum based on alphabetic values. Sanyuktank = a pairing of Mobank + Yogank (not arithmetic sum), e.g., 5 & 3 ⇒ 53.",
+    "calcHeading": "Calculations",
+    "calcNameBlock": "Naamank — {{NAME}}",
+    "mobankLine": "Mobank = {{digits}} → {{mobankBold}}",
+    "yogankLine": "Yogank = {{digitsSpaced}} = {{yogankBold}}",
+    "jointLine": "Sanyuktank = {{mobA}} & {{mobB}} ⇒ {{jointBold}}",
+    "ringLine": "🔱 Harmony Ring = {{ring}} %",
+    "narrative": "All computations indicate that {{A_NAME}} is energetic and intense, while {{B_NAME}} at times loses emotional restraint. Hence this pairing can sway between emotional intensity and rational discipline.\n\nWith Mobank {{A_MOBANK}} and Yogank {{A_YOGANK}}, {{A_NAME}} acts bold and action-oriented; at times, this may turn into impatience. With Naamank {{B_NAAMANK}} and Yogank {{B_YOGANK}}, {{B_NAME}} is devoted and sensitive, often delaying decisions in emotional flux.\n\nIf {{A_NAME}} brings gentle sensitivity to views and {{B_NAME}} practices daily breathwork for steadiness, this union becomes an example of harmony. When both balance their energies, every difference turns into deliberation and every deliberation into decisive action — a graceful balance of courage and compassion.",
+    "bhavarth": "“When intensity meets empathy and discipline meets decision, a union becomes a blessing.”"
+  }
+}
